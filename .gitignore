@@ -1,0 +1,8 @@
+# my_bench (shade-fx-drift) local ignores
+*.log
+.DS_Store
+Thumbs.db
+.env.*.local
+.direnv/
+.idea/
+coverage/
